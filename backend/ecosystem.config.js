@@ -28,7 +28,7 @@ module.exports = {
       repo: DEPLOY_REPO,
       path: DEPLOY_PATH,
       key: '~/.ssh/id_ed25519',
-      ssh_options: '-o IdentitiesOnly=yes',
+      ssh_options: 'IdentitiesOnly=yes',
       // pre-deploy в pm2 выполняется на сервере, поэтому загрузка .env идёт локально
       'pre-deploy-local': `scp -i ~/.ssh/id_ed25519 -o IdentitiesOnly=yes .env ${DEPLOY_USER}@${DEPLOY_HOST}:${DEPLOY_PATH}/shared/.env`,
       'pre-deploy': 'cp $SHARED/.env backend/.env',

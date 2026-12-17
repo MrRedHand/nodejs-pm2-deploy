@@ -17,7 +17,7 @@ module.exports = {
       repo: DEPLOY_REPO,
       path: DEPLOY_PATH,
       key: '~/.ssh/id_ed25519',
-      ssh_options: '-o IdentitiesOnly=yes',
+      ssh_options: 'IdentitiesOnly=yes',
       'post-deploy': 'cd frontend && npm i && NODE_OPTIONS=--openssl-legacy-provider npm run build',
     },
   },
