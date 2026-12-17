@@ -1,3 +1,7 @@
 # Деплой приложения на сервер с использованием pm2
 
-Стартеркит проекта по автоматизации деплоя фронтенда и бэкенда при помощи pm2 (pm2 deploy)
+IP-адрес сервера: 153.51.175.201
+
+Фронтенд: http://gartemg.nomorepartiessite.ru и https://gartemg.nomorepartiessite.ru
+
+Бэкенд: http://api.gartemg.nomorepartiessite.ru и https://api.gartemg.nomorepartiessite.ru

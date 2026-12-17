@@ -154,12 +154,15 @@ function App() {
   function onLogin({ email, password }) {
     api
       .login(email, password)
-      .then((res) => {
+      .then(() => api.getAppInfo())
+      .then(([cardData, userData]) => {
+        setCurrentUser(userData);
+        setCards(cardData);
         setIsLoggedIn(true);
         setEmail(email);
         history.push("/");
       })
-      .catch((err) => {
+      .catch(() => {
         setTooltipStatus("fail");
         setIsInfoToolTipOpen(true);
       });

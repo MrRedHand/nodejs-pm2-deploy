@@ -138,8 +138,11 @@ class Api {
       .then(getResponse)
   }
   }
-  // Замените на адрес вашего бэкенда
-  const api = new Api('http://localhost:3000');
+  const { hostname, protocol } = window.location;
+  const apiAddress = hostname === 'localhost' || hostname === '127.0.0.1'
+    ? 'http://localhost:3000'
+    : `${protocol}//api.${hostname}`;
+  const api = new Api(apiAddress);
   
   export default api;
   
